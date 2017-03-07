@@ -1,4 +1,3 @@
-# Commands List
 ## Change Device Timeout Behavior
 
 Change the timeout behavior for the heartbeat and current. Currently, only heartbeat
