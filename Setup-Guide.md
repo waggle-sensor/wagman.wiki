@@ -10,13 +10,13 @@
 
 First, connect the power cable to the Wagman as seen in the following diagram.
 
-(*Insert Power Diagram*)
+![Power Diagram](https://github.com/waggle-sensor/wagman/blob/master/v3/qa_testing/design_dev_tests/Wagman_Initialization/resources/power_connect.jpg)
 
 ## 2. Flashing the Bootloader
 
 Next, connect the AVRISP device to the Wagman as seen in the following diagram.
 
-(*Insert AVRISP Diagram*)
+![AVRISP Diagram](https://github.com/waggle-sensor/wagman/blob/master/v3/qa_testing/design_dev_tests/Wagman_Initialization/resources/avrisp_connect.jpg)
 
 ...go to the Wagman repo location and run...
 
