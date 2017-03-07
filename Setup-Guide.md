@@ -29,7 +29,7 @@ Finally, connect the micro-USB to the Wagman as seen in the following diagram.
 
 (*Insert USB Diagram*)
 
-...go to the Wagman firmware location and run...
+Now, go to the `v3/Wagman` directory in the wagman repo and run `program-wagman.sh name-of-port` where `name-of-port` is name of the device serial port. (*This needs to be improved or setup to be auto-detected.*)
 
 If this process was successful, you should see the following output. You can
 disconnect the micro USB cable at this point.
