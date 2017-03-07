@@ -1,4 +1,4 @@
-# Setting up a Wagman
+# Setup Guide
 
 ## Tools Required
 
