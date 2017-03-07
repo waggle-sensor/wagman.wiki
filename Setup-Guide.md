@@ -1,6 +1,6 @@
 # Tools Required
 
-* Power pigtail (*needs to be more descriptive*)
+* Power cable (*needs to be more descriptive*)
 * AVRISP mkII compatible device for flashing the bootloader. For example: https://www.amazon.com/Compatible-AVRISP-System-Programmer-interface/dp/B00C7VV6E4
 * Micro-USB cable
 
