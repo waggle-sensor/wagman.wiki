@@ -1,0 +1,42 @@
+# Setting up a Wagman
+
+## Tools Required
+
+* Power pigtail (*needs to be more descriptive*)
+
+* AVRISP mkII compatible device for flashing the bootloader. For example: https://www.amazon.com/Compatible-AVRISP-System-Programmer-interface/dp/B00C7VV6E4
+
+* Micro-USB cable
+
+## Steps
+
+### 1. Powering the Wagman
+
+First, connect the power cable to the Wagman as seen in the following diagram.
+
+(*Insert Power Diagram*)
+
+### 2. Flashing the Bootloader
+
+Next, connect the AVRISP device to the Wagman as seen in the following diagram.
+
+(*Insert AVRISP Diagram*)
+
+...go to the Wagman repo location and run...
+
+If this process was successful, you should see the following output. You can
+disconnect the AVRISP at this point.
+
+### 3. Flashing the firmware
+
+Finally, connect the micro-USB to the Wagman as seen in the following diagram.
+
+(*Insert USB Diagram*)
+
+...go to the Wagman firmware location and run...
+
+If this process was successful, you should see the following output. You can
+disconnect the micro USB cable at this point.
+
+At this point, you've successfully setup a Wagman device which can be used in a
+node!
